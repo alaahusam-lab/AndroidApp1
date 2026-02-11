@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ContactApp</string>
+
+    <string name="hint_name">Enter Name</string>
+    <string name="hint_phone">Enter Phone Number"</string>
+    <string name="save_button">Save</string>
+
+
+</resources>
